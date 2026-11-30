@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>🎂 Alles Gute, Marlene!</title>
+<style>
+  @font-face{font-family:"Great Vibes";src:url(GreatVibes.woff2) format("woff2");font-display:swap}
+  html,body{height:100%;margin:0}
+  body{display:flex;align-items:center;justify-content:center;overflow:hidden;
+    background:linear-gradient(160deg,#ff9a3c,#ff5fa2);
+    font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#fff;text-align:center}
+  .card{position:relative;z-index:1;max-width:30rem;margin:1rem;padding:2rem 1.5rem;
+    background:rgba(255,255,255,.18);border-radius:1.5rem;backdrop-filter:blur(6px);
+    box-shadow:0 10px 40px rgba(0,0,0,.2)}
+  h1{font-family:"Great Vibes","Snell Roundhand","Segoe Script",cursive;font-weight:400;font-size:3.2rem;margin:.1em 0 .3em;text-shadow:0 2px 8px rgba(0,0,0,.2)}
+  p{font-family:Georgia,"Times New Roman",serif;font-size:1.25rem;line-height:1.55;margin:.8em 0}
+  .big{display:block;font-size:4rem;animation:pulse 1s infinite alternate}
+  @keyframes pulse{to{transform:scale(1.2) rotate(5deg)}}
+  .c{position:fixed;top:-2rem;font-size:1.6rem;animation:fall linear infinite;z-index:0}
+  @keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+</style>
+</head>
+<body>
+<div class="card">
+  <span class="big">🎂</span>
+  <h1>Liebe Marlene,</h1>
+  <p>alles Gute zum Geburtstag wünschen dir Jakob, Marina und Christian. ❤️</p>
+  <p>Da wir alle wissen, dass du lieber was Herzhaftes als eine Torte magst, laden wir dich zum Sushi-Essen ein!</p>
+  <span class="big">🍣</span>
+</div>
+<script>
+  var e=["❤️","🎈","🍣","✨","🎂"];
+  for(var i=0;i<24;i++){
+    var s=document.createElement("span");
+    s.className="c";
+    s.textContent=e[i%e.length];
+    s.style.left=Math.random()*100+"vw";
+    s.style.animationDuration=(4+Math.random()*5)+"s";
+    s.style.animationDelay=(-Math.random()*8)+"s";
+    document.body.appendChild(s);
+  }
+</script>
+</body>
+</html>
